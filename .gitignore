@@ -1,0 +1,29 @@
+# Build artifacts
+*.o
+*.a
+*.so
+*.out
+echo_server
+build/
+cmake-build-*/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+nohup.out
+
+# Test files
+stress_test.sh
+stress_test_results.txt
+server.log
+/tmp/
